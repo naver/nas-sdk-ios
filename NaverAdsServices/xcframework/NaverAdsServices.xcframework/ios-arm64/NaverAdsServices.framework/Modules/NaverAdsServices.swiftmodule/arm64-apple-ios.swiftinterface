@@ -128,7 +128,10 @@ public enum NASVASTMacro : Swift.String, Swift.CaseIterable {
 }
 @objc @_inheritsConvenienceInitializers @objcMembers public class GFPNetworkUtils : ObjectiveC.NSObject {
   @objc public static let sharedInstance: NaverAdsServices.GFPNetworkUtils
-  @objc public var info: Swift.Dictionary<Swift.String, Swift.Int>?
+  @objc public var info: Swift.Dictionary<Swift.String, Swift.Int>? {
+    @objc get
+    @objc set
+  }
   @objc public var networkType: NaverAdsServices.GFPNetworkType {
     @objc get
   }
@@ -1500,6 +1503,13 @@ public struct GFPWebViewAppEnvironment : Swift.Codable {
 }
 extension NaverAdsServices.GFPWebViewManager : WebKit.WKScriptMessageHandlerWithReply {
   @_Concurrency.MainActor @preconcurrency @objc dynamic public func userContentController(_ userContentController: WebKit.WKUserContentController, didReceive message: WebKit.WKScriptMessage, replyHandler: @escaping @_Concurrency.MainActor (Any?, Swift.String?) -> Swift.Void)
+}
+final public class GFPLocked<Value> {
+  public init(_ value: Value)
+  final public func withLock<R>(_ body: (inout Value) throws -> R) rethrows -> R
+  @objc deinit
+}
+extension NaverAdsServices.GFPLocked : @unchecked Swift.Sendable where Value : Swift.Sendable {
 }
 extension NaverAdsServices.NASVASTMacro : Swift.Equatable {}
 extension NaverAdsServices.NASVASTMacro : Swift.Hashable {}

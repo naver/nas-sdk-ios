@@ -3778,12 +3778,10 @@
             "mangledName": "$s16NaverAdsServices15GFPNetworkUtilsC4infoSDySSSiGSgvp",
             "moduleName": "NaverAdsServices",
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
+              "RawDocComment",
               "ObjC"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -3823,7 +3821,6 @@
                 "usr": "c:@M@NaverAdsServices@objc(cs)GFPNetworkUtils(im)info",
                 "mangledName": "$s16NaverAdsServices15GFPNetworkUtilsC4infoSDySSSiGSgvg",
                 "moduleName": "NaverAdsServices",
-                "implicit": true,
                 "declAttributes": [
                   "ObjC"
                 ],
@@ -3872,7 +3869,6 @@
                 "usr": "c:@M@NaverAdsServices@objc(cs)GFPNetworkUtils(im)setInfo:",
                 "mangledName": "$s16NaverAdsServices15GFPNetworkUtilsC4infoSDySSSiGSgvs",
                 "moduleName": "NaverAdsServices",
-                "implicit": true,
                 "declAttributes": [
                   "ObjC"
                 ],
@@ -3960,6 +3956,7 @@
             "moduleName": "NaverAdsServices",
             "declAttributes": [
               "AccessControl",
+              "RawDocComment",
               "ObjC"
             ],
             "accessors": [
@@ -60061,6 +60058,144 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "NaverAdsServices",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "GFPLocked",
+        "printedName": "GFPLocked",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GFPLocked",
+                "printedName": "NaverAdsServices.GFPLocked<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:16NaverAdsServices9GFPLockedC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16NaverAdsServices9GFPLockedCyACyxGxcfc",
+            "mangledName": "$s16NaverAdsServices9GFPLockedCyACyxGxcfc",
+            "moduleName": "NaverAdsServices",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Value>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "withLock",
+            "printedName": "withLock(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(inout τ_0_0) throws -> τ_1_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16NaverAdsServices9GFPLockedC8withLockyqd__qd__xzKXEKlF",
+            "mangledName": "$s16NaverAdsServices9GFPLockedC8withLockyqd__qd__xzKXEKlF",
+            "moduleName": "NaverAdsServices",
+            "genericSig": "<τ_0_0, τ_1_0>",
+            "sugared_genericSig": "<Value, R>",
+            "declAttributes": [
+              "Final",
+              "Rethrows",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:16NaverAdsServices9GFPLockedC",
+        "mangledName": "$s16NaverAdsServices9GFPLockedC",
+        "moduleName": "NaverAdsServices",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<Value>",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "UIColor",
         "printedName": "UIColor",
@@ -64561,37 +64696,9 @@
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPNetworkUtils.swift",
       "kind": "StringLiteral",
-      "offset": 839,
-      "length": 8,
-      "value": "\"status\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPNetworkUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 905,
-      "length": 13,
-      "value": "\"isExpensive\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPNetworkUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 971,
-      "length": 9,
-      "value": "\"hasIPv4\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPNetworkUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 1033,
-      "length": 9,
-      "value": "\"hasIPv6\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPNetworkUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 1094,
-      "length": 11,
-      "value": "\"hasNewDNS\""
+      "offset": 1194,
+      "length": 28,
+      "value": "\"com.gfpsdk.network.monitor\""
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/UIView+GFPCommon.swift",
@@ -64792,65 +64899,37 @@
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
       "kind": "StringLiteral",
-      "offset": 524,
+      "offset": 491,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
       "kind": "StringLiteral",
-      "offset": 561,
+      "offset": 528,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 597,
+      "offset": 564,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 640,
+      "offset": 607,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 954,
+      "offset": 921,
       "length": 1,
       "value": "0"
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1632,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 1531,
-      "length": 70,
-      "value": "\"com.navercorp.da.gfp.NaverAdsServices.GFPLocationUtils.isInitialized\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 1665,
-      "length": 76,
-      "value": "\"com.navercorp.da.gfp.NaverAdsServices.GFPLocationUtils.authorizationStatus\""
-    },
-    {
-      "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Utils\/GFPLocationUtils.swift",
-      "kind": "StringLiteral",
-      "offset": 1885,
-      "length": 72,
-      "value": "\"com.navercorp.da.gfp.NaverAdsServices.GFPLocationUtils.currentLocation\""
     },
     {
       "filePath": "\/Users\/user\/actions-ios-runner\/_work\/nas-sdk-ios\/nas-sdk-ios\/NaverAdsServices\/Config\/GFPDeviceInfo.swift",

@@ -42,11 +42,11 @@
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		t/QUIZgXi3kV33xDDEgfpbZbOiM=
+		DPoO0iFI+obJukAgVbcNbN4JqVE=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		L1Dk/iBtWhp8x4atNL2W2WTXAJY=
+		x5550xogcoj6ueKu9hXEprncJDQ=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -54,19 +54,19 @@
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		L1Dk/iBtWhp8x4atNL2W2WTXAJY=
+		x5550xogcoj6ueKu9hXEprncJDQ=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		csYsCLGS9pzkS6wJioMExR6Z39M=
+		JbBX1CzV/u7c8am7HWvXBaiqt+U=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		t/QUIZgXi3kV33xDDEgfpbZbOiM=
+		DPoO0iFI+obJukAgVbcNbN4JqVE=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qwl77fQUnzD8708vTk4tqtcjPto=
+		Gw4vGEFo3UT7XjDw94LGFes5PD0=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -74,11 +74,11 @@
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qwl77fQUnzD8708vTk4tqtcjPto=
+		Gw4vGEFo3UT7XjDw94LGFes5PD0=
 		</data>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wWbAh4l1qap7xYOJ15zaPRmA6sI=
+		D8aFq+rr+iVMFqqeCFuau+xdGOU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -147,14 +147,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PpIlZ1xyMJcBJqkqYOxEtEO6c1h3ZNW9xIDc/hxLB84=
+			l1YSy0zDbP+7WvXsSe9VHSj49eou8i1iQwpvHIuorws=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWvEV6XlcC7nNre22Pg651DhUOqc6n1GSRf//TJlHPo=
+			3t1GQ5yIwJhH4t38Dq+Zd2kZZcbIXUpilyTpcO2LOek=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -168,28 +168,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWvEV6XlcC7nNre22Pg651DhUOqc6n1GSRf//TJlHPo=
+			3t1GQ5yIwJhH4t38Dq+Zd2kZZcbIXUpilyTpcO2LOek=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fiiqPqoijy0TCeLyw2fnY8P7qJtfVR8ynH8lXayq8RE=
+			Icqd03dcFTgNCmnQdbwNSMre/es2KguscB9j1TX/aFU=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PpIlZ1xyMJcBJqkqYOxEtEO6c1h3ZNW9xIDc/hxLB84=
+			l1YSy0zDbP+7WvXsSe9VHSj49eou8i1iQwpvHIuorws=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LOnxAsxUv7wnfX/o0rs8sNgDHamyXy6dP5bTl0rQuZM=
+			gdzfWX7Y4ohUqCRLYQ202rpQ5JoGXVwdxrEy9mPvyAM=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -203,14 +203,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LOnxAsxUv7wnfX/o0rs8sNgDHamyXy6dP5bTl0rQuZM=
+			gdzfWX7Y4ohUqCRLYQ202rpQ5JoGXVwdxrEy9mPvyAM=
 			</data>
 		</dict>
 		<key>Modules/NaverAdsServices.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rBxeAuFXkvjV+radoS2zgf1gdru+SrQy5dbpe3cm0tU=
+			lWScofoqB6XOle6gwuGg/jezkxgiScMsrOvtFhmNW4k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
